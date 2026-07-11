@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Megha — Small-Batch Coffee Roastery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <span class="logo">
+          <svg class="logo-mark" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <circle cx="17" cy="18" r="15.25" stroke="#c9862e" stroke-width="1"/>
+            <path d="M10 12c1.2-1.6 2.4-1.6 3.2 0" stroke="#e3a752" stroke-width="1" stroke-linecap="round"/>
+            <path d="M14 10.5c1.2-2 2.6-2 3.6 0" stroke="#e3a752" stroke-width="1" stroke-linecap="round"/>
+            <path d="M18.5 12c1-1.7 2.3-1.7 3.2 0" stroke="#e3a752" stroke-width="1" stroke-linecap="round"/>
+            <text x="17" y="26" text-anchor="middle" font-family="'Instrument Serif', serif" font-style="italic" font-size="14" fill="#f2e9de">M</text>
+          </svg>
+          Megha
+        </span>
+        <nav class="nav-links">
+          <a href="#shop">Shop</a>
+          <a href="#about">Roastery</a>
+        </nav>
+        <button id="cart-toggle" class="cart-toggle" aria-label="Open bag">
+          Bag <span id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="ember-glow" aria-hidden="true"></div>
+      <p class="eyebrow">Small-batch · roasted to order</p>
+      <h1>Coffee kindled,<br /><em>not mass-produced.</em></h1>
+      <p class="hero-sub">
+        We roast in 3kg drums, twice a week, and ship within 48 hours of the
+        batch. Every bag carries its roast date — no exceptions.
+      </p>
+    </section>
+
+    <main id="shop" class="shop">
+      <div class="shop-head">
+        <h2>Current Roasts</h2>
+        <p class="shop-sub">Four origins, roasted this Tuesday.</p>
+      </div>
+      <div id="product-list" class="product-grid">
+        <!-- Products injected by script.js -->
+      </div>
+    </main>
+
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping bag">
+      <div class="cart-head">
+        <h2>Your Bag</h2>
+        <button id="cart-close" class="icon-btn" aria-label="Close bag">
+          &times;
+        </button>
+      </div>
+      <div id="cart-items" class="cart-items">
+        <p id="empty-cart" class="empty-cart">
+          Your bag is empty.<br />Add a roast to get kindling.
+        </p>
+      </div>
+      <div id="cart-total" class="cart-total hidden">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="total-price">$0.00</span>
+        </div>
+        <button id="checkout-btn" class="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
